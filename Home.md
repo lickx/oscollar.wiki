@@ -1,1 +1,3 @@
 OpenCollar - submission set free™ is an organisation that strives to provide a fully open-sourced submission collar for use in the Second Life® virtual metaverse environment. This wiki is where the documentation for the collar is developed and stored. Bugs should be reported at the Issues section of this repo.
+
+The wiki here is currently a mess and I would be grateful for some help to port the _wiki_ stuff from the old wiki. All the non programming related stuff we can have on the website.
