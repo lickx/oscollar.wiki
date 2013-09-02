@@ -26,7 +26,7 @@ Features not found in other collars
 
     best of all, free open-source code! 
 
-Please report any bugs you find or feature requests to the OpenCollar bug tracker at http://code.google.com/p/OpenCollar/issues.
+Please report any bugs you find to Issues.
 Important
 
 OpenCollar automatically sets the command prefix to the wearer's initials. Enter the wearer's initials before all the commands below. For example, if Greta Grumpsalot were wearing the collar, she would prefix all commands with her initials "gg", typing for example "ggnadu" rather than simply "nadu". Use the prefix command (section 4.0, below) to change the prefix if one other than the default initials is desired.
