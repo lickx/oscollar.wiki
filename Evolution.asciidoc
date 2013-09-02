@@ -1,6 +1,6 @@
 What is the Evolution Project?
 
-    This started as a project to standaradize settings variable names, and to ensure smoother Add-On compatibility with said standardized naming. It began with post 3.809 bug-fixes and has had a few other bug-fixes, as well as a few feature additions/changes, and has evolved into a full-fledged experimental collar system that may likely become our release version in the future. 
+This started as a project to standaradize settings variable names, and to ensure smoother Add-On compatibility with said standardized naming. It began with post 3.809 bug-fixes and has had a few other bug-fixes, as well as a few feature additions/changes, and has evolved into a full-fledged experimental collar system that may likely become our release version in the future. 
 
 NOTE: Evolution branch version 3.841 is now included in OpenCollar Full Release 3.9. Go to the main User Guide for documentation on OpenCollar version 3.9.
 Introduction
