@@ -26,4 +26,4 @@ Textures
 
 This is also a new feature for designers. You can now set textures to only be used by specified elements, by simply adding the element name to the texture's name + a tilde (~). EX: Ring~steel as a texture name, would prevent this texture from being used by any element other than "Ring," and would show "steel" as an option in the texture menu for only the Ring element.
 
-More than one element may be indicated, with tildes between each. For instance, say that your collar has 4 elements: Base, Ring, Loop, and Strap. "Ring~Loop~steel" would set the steel texture to only be used by Ring & Loop, not by Base or Strap. Element names for this use are case-sensitive; Ring is not the same element as ring or rIng, where the script is concerned. 
+More than one element may be indicated, with tildes between each. For instance, say that your collar has 4 elements: Base, Ring, Loop, and Strap. "Ring~Loop~steel" would set the steel texture to only be used by Ring & Loop, not by Base or Strap. Element names for this use are case-sensitive; Ring is not the same element as ring or riNg, where the script is concerned. 
