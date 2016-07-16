@@ -1,5 +1,3 @@
-#OsCollar3 Roadmap
-
 The following still needs to be done for our first full release inworld
 Feel free to help if you're interested in contributing
 
