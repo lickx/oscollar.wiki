@@ -23,4 +23,8 @@ OpenSim: if ((~Expr1) && (~Expr2))
 SecondLife: if (myList)  
 OpenSim: if (llGetListLength(myList))
 
+###OSSL replacement for custom StrReplace function:
+[[osReplaceString|http://opensimulator.org/wiki/OsReplaceString]]  
+There are more interesting functions (reg exp etc)
+
 More to be added..
