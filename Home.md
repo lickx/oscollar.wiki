@@ -4,3 +4,5 @@ OsCollar3 is the branch based on OpenCollar 3.x
 OsCollar6 is the branch based on OpenCollar master
 
 [[OsCollar3 Roadmap|OsCollar3Roadmap]]
+
+[[LSL compatibility|LSLCompatibility]] between OpenSim and Second Life
