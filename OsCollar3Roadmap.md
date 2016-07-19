@@ -5,6 +5,7 @@ Code
 * Complete rebuild and test on OpenSim 0.8.x for maximum compatibility
 * Evaluate whether script pinning works for an updater
 * Mesh label backport?
+* Proper Readme.md
 
 Art
 * House style for box art, vendors
