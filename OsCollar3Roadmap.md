@@ -4,7 +4,7 @@ Feel free to help if you're interested in contributing
 Code
 * Complete rebuild and test on OpenSim 0.8.x for maximum compatibility
 * Evaluate whether script pinning works for an updater
-* Mesh label backport?
+* Mesh label backport? [DONE]
 * Proper Readme.md
 
 Art
