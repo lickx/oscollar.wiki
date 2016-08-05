@@ -5,6 +5,6 @@ OsCollar6 is the branch based on OpenCollar master
 
 [[OsCollar3 Roadmap|OsCollar3Roadmap]]
 
-[[OpenSim 0.8.x Compatibility|OpenSim08Compatibility]]
-[[OpenSim 0.9.x Compatibility|OpenSim09Compatibility]]
+[[OpenSim 0.8.x Compatibility|OpenSim08Compatibility]]  
+[[OpenSim 0.9.x Compatibility|OpenSim09Compatibility]]  
 [[LSL compatibility|LSLCompatibility]] between OpenSim and Second Life
