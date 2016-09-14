@@ -4,7 +4,7 @@ OsCollar3 is the branch based on OpenCollar 3.99x - This port is feature complet
 
 OsCollar6 is the branch based on OpenCollar master ('six') - A much improved and modernized collar in active development by the OpenCollar developers. For this port we have the core stuff done and usable since recently.
   
-[[OsCollar6 Roadmap|OsCollar6Roadmap]]
+[[OsCollar6 Roadmap|OsCollar6Roadmap]]  
 [[LSL compatibility|LSLCompatibility]] between OpenSim and Second Life
   
 A reference collar for both branches can be acquired at the OsGrid sim 'Oaks Woods' for now. For hypergridders, the address to use in the world map is hg.osgrid.org:80:Oaks Woods
