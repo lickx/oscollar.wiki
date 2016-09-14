@@ -1,6 +1,6 @@
 Code
 * Evaluate whether script pinning works for an updater
-* [[Unported scripts can be found here|UnportedScripts]]
+* [[Script porting status|ScriptStatus]]
 
 Art/design - note we can't use existing (c) logos or art
 * House style for box art, vendors
