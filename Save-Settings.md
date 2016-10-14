@@ -12,6 +12,6 @@ Should this not be possible (ie. grid policy), then your only recourse is the ol
 
 * Press "Print" in the Settings dialog to get a printout of your settings in local chat
 * Type *\<prefix\>show storage* to make the storage prim appear
-* Open the .settings notecard within the settings prim, or create a new one if needed
-* Copy & paste the printed settings from local chat into the .settings notecard
+* Open the .settings notecard within the storage prim, or create a new one if needed
+* Copy & paste the printed settings from local chat into the .settings notecard and save
 * Hide the storage prim again with *\<prefix\>hide storage*
