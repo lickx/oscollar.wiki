@@ -1,5 +1,5 @@
 Code
-* Evaluate whether script pinning works for an updater
+* Make an updater (the OC one doesn't work ATM)
 * [[Script porting status|ScriptStatus]]
 
 Art/design - note we can't use existing (c) logos or art
