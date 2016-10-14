@@ -1,8 +1,8 @@
-src/ao - work not started yet  
+src/ao - complete 
   
 src/collar - complete  
   
-src/installer - work not started yet  
+src/installer - doesn't work yet  
   
 src/remote - work not started yet  
   
