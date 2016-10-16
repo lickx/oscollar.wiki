@@ -7,7 +7,7 @@ src/installer - doesn't work yet
   
 src/remote - work not started yet  
   
-src/spares - partially done:
+src/spares - partially complete:
 * oc_camera.lsl
 * oc_rlvsuite_alt.lsl  
 * oc_rlvstuff.lsl
