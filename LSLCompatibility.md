@@ -27,4 +27,21 @@ OpenSim: if (llGetListLength(myList))
 [[osReplaceString|http://opensimulator.org/wiki/OsReplaceString]]  
 There are more interesting functions (reg exp etc)
 
+###Check for empty list:
+SecondLife: if (mylist==[])
+OpenSim: if (llGetListLength(mylist)==0)
+
+###Redeclaration of variables within function scope:
+integer i = 3;
+for ( ; ; ) {
+    integer i = 4; // throws error in OpenSim
+}
+
+###No cleanup of handles:
+llTargetRemove(myHandle);
+In OpenSim doesn't set myHandle to 0
+
+###OpenSim Bug: llMoveToTarget
+In OpenSim, when used in more than one script in the same object, triggers at_target and not_at_target in all scripts that have such events. LSL wiki states this should be limited to the script where the llMoveToTarget is used in. We work around this by explicitly checking for the handle and setting it to 0 when unused. For example oc_leash and oc_couple caused conflicts when using the original code.
+
 More to be added..
