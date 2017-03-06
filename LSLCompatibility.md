@@ -28,17 +28,17 @@ OpenSim: if (llGetListLength(myList))
 There are more interesting functions (reg exp etc)
 
 ###Check for empty list:
-SecondLife: if (mylist==[]) 
+SecondLife: if (mylist==[])  
 OpenSim: if (llGetListLength(mylist)==0)
 
 ###Redeclaration of variables within function scope:
-integer i = 3; 
-for ( ; ; ) { 
-    integer i = 4; // throws error in OpenSim 
+integer i = 3;  
+for ( ; ; ) {  
+    integer i = 4; // throws error in OpenSim  
 }
 
 ###No cleanup of handles:
-llTargetRemove(myHandle); 
+llTargetRemove(myHandle);  
 In OpenSim doesn't set myHandle to 0
 
 ###OpenSim Bug: llMoveToTarget
