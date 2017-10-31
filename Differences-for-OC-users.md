@@ -4,11 +4,11 @@ These are the improvements and differences with OpenCollar you will notice as a 
 * Ignore NPC avatars. We might release a collar tailored for NPC's some day..
 
 # Relay
-* The relay has smartstrip re-introduced as an option
-* While solid, it might be less fast than the SL equivalent because we had to work around OpenSim's LSL limitations
+* Supports smartstrip
+* While solid, it might be less fast than the SL equivalent because we had to replace certain LSL optimizations that don't aren't supported in OpenSim but are in SL
 
 # Settings
-* Settings can be saved through the menu in the Collar as well as in the Remote. This does require region owners to modify osslEnable.ini: osMakeNotecard = true
+* Settings can be saved through the menu in the Collar as well as in the Remote. This does require region owners to modify osslEnable.ini: allow_osMakeNotecard = true
 
 # Outfits
 * Allow use of smartstrip in outfits, at the expense of being able to categorize outfits
@@ -17,9 +17,6 @@ These are the improvements and differences with OpenCollar you will notice as a 
 
 # Settings
 * The resize function works well (even in OpenSim 0.8), but different than the resizer in OpenCollar
-
-# Main menu
-* No 'personal quote' is implemented yet that was introduced in OC 6.6.0
 
 # All menus
 * Abandon clickable links in the menus to reduce visual clutter since we have a lot of v1 viewer users
