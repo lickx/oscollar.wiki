@@ -4,8 +4,8 @@ These are the improvements and differences with OpenCollar you will notice as a 
 * Ignore NPC avatars. We might release a collar tailored for NPC's some day..
 
 # Relay
-* Supports smartstrip
-* While solid, it might be less fast than the SL equivalent because we had to replace certain LSL optimizations that don't aren't supported in OpenSim but are in SL
+* We ship with the legacy relay which supports smartstrip; the newer, simplified relay can also be used.
+* While solid, the relays might be less fast than the SL equivalents because we had to revert certain LSL optimizations that are not supported in OpenSim
 
 # Settings
 * Settings can be saved through the menu in the Collar as well as in the Remote. This does require region owners to modify osslEnable.ini: allow_osMakeNotecard = true
@@ -13,13 +13,13 @@ These are the improvements and differences with OpenCollar you will notice as a 
 # Outfits
 * Allow use of smartstrip in outfits, at the expense of being able to categorize outfits
 * Drag and drop outfits from the viewer 'My Outfits' will continue to work also
-* In addition to RLVa, also allow RLV viewers. For this to work, "#RLV/.outfits" had to be renamed to "#RLV/outfits" and instead of "#RLV/.outfits/.core" we use "#RLV/core"; this means these folders are no longer invisible.
+* In addition to RLVa, also allow RLV viewers to use outfits. Because of this feature, "#RLV/.outfits" had to be renamed to "#RLV/outfits" and "#RLV/.outfits/.core" moved to "#RLV/core". This means they are not invisible.
 
 # Settings
 * The resize function works well (even in OpenSim 0.8), but different than the resizer in OpenCollar
 
 # All menus
-* Abandon clickable links in the menus to reduce visual clutter since we have a lot of v1 viewer users
+* Abandon clickable links (introduced in viewer 2 and 3) in the menus to reduce visual clutter since we have a lot of v1-like viewer users
 
 # About menu
 * We show 'Hypergrid' for origin, if the origin is from a foreign grid
