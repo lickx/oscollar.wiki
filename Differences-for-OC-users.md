@@ -24,3 +24,5 @@ These are the improvements and differences with OpenCollar you will notice as a 
 
 # Legacy apps
 * The camera app only works in OpenSim 0.9 because OpenSim 0.8 has an incomplete JSON implementation
+
+[Click here](https://github.com/VirtualDisgrace/opencollar/compare/master...lickx:master) for a full diff between upstream VirtualDisgrace and OsCollar
