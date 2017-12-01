@@ -5,7 +5,7 @@ OsCollar is a fully open-sourced submission collar for use in the OpenSim virtua
 
 *oscollar3* is the legacy branch based on OpenCollar 3.99x - This port is feature complete now but will see no more work and is deprecated.
 
-A reference collar for both branches can be acquired at [['Kinky Hub'|http://opensimworld.com/hop/78323-Kinky-Hub]].
+A reference collar can be acquired at [['Kinky Hub'|http://opensimworld.com/hop/78323-Kinky-Hub]].
   
 [[Setting up OpenSim for optimal use of OsCollar|SetupOpenSim]]  
 
@@ -13,3 +13,4 @@ A reference collar for both branches can be acquired at [['Kinky Hub'|http://ope
 [[LSL compatibility|LSLCompatibility]] between OpenSim and Second Life  
 [[OsCollar6 Roadmap|OsCollar6Roadmap]]  
 
+Currently it's a bit of a one man show, I'd love to see more OpenSim people involved in this. Even if you can't code, you could help with documentation on the wiki!
