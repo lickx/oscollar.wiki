@@ -7,6 +7,13 @@ Make sure the following settings are set to true:
   
 AllowOSFunctions = true  
 Allow_osMakeNotecard = true  
+  
+List of ossl functions used throughout the project:
+* osIsUUID
+* osIsNpc
+* osReplaceString
+* osMakeNotecard
+..more? please add
 
-# Fix jumping/flying of the sub when leashed (and other products using llMoveToTarget in their scripts)
-This is a problem within OpenSim code that can be fixed by applying the patch in [opensim-patches](https://github.com/lickx/opencollar-os/tree/master/opensim-patches/MoveToTarget).
+# Fix jumping/flying of the sub when leashed
+This is a problem within OpenSim core that can be fixed by applying the patch in [opensim-patches](https://github.com/lickx/opencollar-os/tree/master/opensim-patches/MoveToTarget).
