@@ -8,7 +8,7 @@ These are the improvements and differences with OpenCollar you will notice as a 
 * While solid, the relays might be less fast than the SL equivalents because we had to revert certain LSL optimizations that are not supported in OpenSim
 
 # Settings
-* Settings [[can be saved|SaveSettings]] through the menu in the Collar as well as in the Remote. This does require region owners to modify osslEnable.ini: allow_osMakeNotecard = true
+* Settings [[can be saved|Save-Settings]] through the menu in the Collar as well as in the Remote. This does require region owners to modify osslEnable.ini: allow_osMakeNotecard = true
 
 # Outfits
 * Allow use of smartstrip in outfits, at the expense of being able to categorize outfits
