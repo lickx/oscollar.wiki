@@ -1,13 +1,13 @@
 # The menu
-* [[Main (menu)]]
-* [[Apps (menu)]]
-* [[Animations (menu)]]
-* [[Capture (menu)]]
-* [[Leash (menu)]]
-* [[RLV (menu)]]
-* [[Access (menu)]]
-* [[Settings (menu)]]
-* [[About (menu)]]
+* [[Main|Main (menu)]]
+* [[Apps|Apps (menu)]]
+* [[Animations|Animations (menu)]]
+* [[Capture|Capture (menu)]]
+* [[Leash|Leash (menu)]]
+* [[RLV|RLV (menu)]]
+* [[Access|Access (menu)]]
+* [[Settings|Settings (menu)]]
+* [[About|About (menu)]]
 
 # Differences for OpenCollar users
 See [[Differences for OC users]]
