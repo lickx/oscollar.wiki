@@ -1,7 +1,7 @@
-* The menu
+# The menu
 
-* Differences for OpenCollar users
+# Differences for OpenCollar users
 See [[Differences for OC users]]
 
-* Releases
+# Releases
 - [[OsCollar 6.8]]
