@@ -11,7 +11,7 @@ Be sure to include the 'GoldChain' texture in the collar
 
 ## Hide a LED completely
 Set texture to 'Default Transparent Texture'  
-LEDNAME&tilde;notexture&tilde;nocolor&tilde;nohide&tilde;noshiny&tilde;noglow  
+Description field: LEDNAME&tilde;notexture&tilde;nocolor&tilde;nohide&tilde;noshiny&tilde;noglow  
 
 # Optional feature prims are to be named in their object descriptions:
 ## Bell  
