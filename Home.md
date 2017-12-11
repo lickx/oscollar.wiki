@@ -1,9 +1,11 @@
 # About
-OsCollar is a fully open-sourced submission collar for use in the OpenSim virtual metaverse environment. It is a port of OpenCollar from Second Life. This wiki is where the documentation for the collar is developed and stored. Bugs should be reported at the Issues section of this repo.
+OsCollar is a fully open-sourced submission collar for use in the OpenSim virtual metaverse environment. It is a port of OpenCollar from Second Life. This wiki is where the documentation for the collar is developed and stored. Bugs should be reported at the [[Issues|https://github.com/lickx/opencollar-os/issues]] section above.
 
-*oscollar6* is the stable branch based on OpenCollar master ('six') - A much improved and modernized collar in active development by the OpenCollar developers. It is now also the standard collar used in SL. We have everything but a few spares working
-
-*oscollar3* is the legacy branch based on OpenCollar 3.99x - This port is feature complete now but will see no more work and is deprecated.
+## Portals
+* [[Users]]
+* [[Creators]]
+* [[Developers]]
+* [[Sim owners]]
 
 A reference collar can be acquired at [['Kinky Hub'|http://opensimworld.com/hop/78323-Kinky-Hub]].
   
