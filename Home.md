@@ -9,8 +9,3 @@ A reference collar can be acquired at [['Kinky Hub'|http://opensimworld.com/hop/
   
 [[Setting up OpenSim for optimal use of OsCollar|SetupOpenSim]]  
 
-# Developers
-[[LSL compatibility|LSLCompatibility]] between OpenSim and Second Life  
-[[OsCollar6 Roadmap|OsCollar6Roadmap]]  
-
-Currently it's a bit of a one man show, I'd love to see more OpenSim people involved in this. Even if you can't code, you could help with documentation on the wiki!
