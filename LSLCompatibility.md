@@ -22,11 +22,11 @@ OpenSim: if ((~Expr1) && (~Expr2))
 There are more interesting functions (reg exp etc)
 
 ### If list has elements:
-SecondLife: if (lMyList)  
+SecondLife: if (lMyList) or if (lMyList!=[]) 
 OpenSim: if (llGetListLength(lMyList) > 0)
 
 ### If list is empty:
-SecondLife: if (lMyList==[])
+SecondLife: if (lMyList==[]) 
 OpenSim: if (llGetListLength(lMyList) == 0)
 
 ### Redeclaration of variables within function scope:
