@@ -13,4 +13,4 @@
 See [[Differences for OC users]]
 
 # Releases
-- [[OsCollar 6.8]]
+- [[OsCollar 6.8|OsCollar 6.8 Release Notes]]
