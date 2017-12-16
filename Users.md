@@ -1,6 +1,8 @@
 # The menu
 * [[Main|Main (menu)]]
 * [[Apps|Apps (menu)]]
+** [[Bell|Bell (app)]]
+** [[Bell|Titler (app)]]
 * [[Animations|Animations (menu)]]
 * [[Capture|Capture (menu)]]
 * [[Leash|Leash (menu)]]
