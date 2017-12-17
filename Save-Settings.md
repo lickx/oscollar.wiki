@@ -5,9 +5,13 @@ OpenSim is plagued by loss of script state. This can happen in various situation
 * Hypergrid teleport at the 2nd jump
 * Relogging into a different sim
 
-We made it so settings can not only be printed, but also saved to the .settings card, so we have some way of restoring the settings when script state loss happens.
+What is script state? It means amongst other things the contents of any variables, and the state the state-machine is in.
 
-On a default OpenSim configuration, this will only work if you are the region owner or a region manager. To enable this functionality for any user visiting the region, look into "config-include/osslEnable.ini" for:
+One way to store data would be storing info in prim metadata; for example some strings can be stored (object name, desc), some keys (texture, sculptmap), some floats, some ints but space is very tight and we'd need a whole bunch of prims as 'prim harddisk'. If you're interested in this idea see this interesting implementation called [[PrimDrive|http://grimore.org/secondlife/primfs_and_primdrive]].
+
+To make recovering from script state loss easier, we made it so settings can not only be printed, but also saved to the .settings card. Do note that by design, the .settings card was never intended for the purpose of storing all kinds of stuff but we have no other easy recourse.
+
+On a default OpenSim configuration, saving will only work if you are the region owner or a region manager. To enable this functionality for any user visiting the region, look into "config-include/osslEnable.ini" for:
 
   Allow_osMakeNotecard =            ${XEngine|osslParcelO}ESTATE_MANAGER,ESTATE_OWNER
 
