@@ -1,4 +1,11 @@
-This will save your current settings to the .settings card.
+OpenSim is plagued by loss of script state. This can happen in various situations:
+
+* Local sim crossing
+* Local teleport
+* Hypergrid teleport at the 2nd jump
+* Relogging into a different sim
+
+We made it so settings can not only be printed, but also saved to the .settings card, so we have some way of restoring the settings when script state loss happens.
 
 On a default OpenSim configuration, this will only work if you are the region owner or a region manager. To enable this functionality for any user visiting the region, look into "config-include/osslEnable.ini" for:
 
