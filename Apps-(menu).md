@@ -9,3 +9,4 @@
 * [[Legacy RLV Stuff|Legacy RLV Stuff (app)]]
 
 # Third party Apps
+* [[OsCuffs|OsCuffs (app)]]
