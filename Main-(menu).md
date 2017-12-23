@@ -1,11 +1,11 @@
-#General
+# General
 The prefix is displayed, which is by default the first two letters of your first name. To change it, type <prefix> prefix xy (to change it to xy).
 
 The private channel can be changed by <prefix> channel 2 (in this case to channel 2)
 
 The safeword can be changed by <prefix> safeword NEWSAFEWORD
 
-#Buttons
+# Buttons
 ## LOCK / UNLOCK
 Prevents or allows the wearer from detaching the collar
 
