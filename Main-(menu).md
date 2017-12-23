@@ -1,0 +1,34 @@
+#General
+The prefix is displayed, which is by default the first two letters of your first name. To change it, type <prefix> prefix xy (to change it to xy).
+
+The private channel can be changed by <prefix> channel 2 (in this case to channel 2)
+
+The safeword can be changed by <prefix> safeword NEWSAFEWORD
+
+#Buttons
+## LOCK / UNLOCK
+Prevents or allows the wearer from detaching the collar
+
+## Apps
+Opens the menu for installed apps
+
+## Animations
+Opens the animation menu
+
+## Capture
+Opens the menu for short-term capture roleplay
+
+## Leash
+Opens the leash menu for anchoring, passing and various options
+
+## RLV
+Functionality that requires RLV support to be enabled in the viewer
+
+## Access
+Opens the menu for Owners/Trustees as well as blacklists
+
+## Settings
+Opens the settings menu
+
+## About
+The version, creator of the collar and legal notices
