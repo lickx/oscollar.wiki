@@ -43,6 +43,9 @@ In OpenSim doesn't set iMyHandle to 0
 When llMoveToTarget() used in more than one script in the same object, triggers at_target and not_at_target in all scripts that have such events. LSL wiki states this should be limited to the script where the llMoveToTarget is used in. We work around this by explicitly checking for the handle and setting it to 0 when unused. For example oc_leash and oc_couple caused conflicts when using the original code.
 
 ### OSSL functions
-There are some interesting ossl functions but most can't be used on an unmodified opensim (apart from region owners/managers) and because we strive for maximum compatibility we keep usage of them limited.
+There are some interesting ossl functions but most can't be used on an unmodified opensim (apart from region owners/managers) and because we strive for maximum compatibility we keep usage of them limited. Not being able to use these functions in common scenarios begs the question why these ossl functions where invented for OpenSim at all.
+
+### llMinEventDelay(float delay)
+Using this causes hard to find bugs. Either works somewhat at times > 0.5 or doesn't work reliably at all. Best to comment out this function.
 
 More to be added..
