@@ -4,7 +4,7 @@ This is mostly the same as VD OpenCollar with the following differences
 There are two RLV implementations: RLV and RLVa. In OsCollar, Outfits work with any RLV and RLVa viewer. In the SL OpenCollar, Outfits only work with RLVa because RLV implements hidden folders different. We don't use hidden folders for outfits.
 
 # Outfits can optionally support SmartStrip
-For this to work, just populate an outfits with subfolders like this:
+For this to work, just populate an outfit with subfolders like this:
 * avatar (any other stuff that doesn't need to come off, like a different hair per outfit)
 * upper (containing a dummy shirt + a mesh top)
 * lower (containing a dummy pants + a mesh skirt and panties)
