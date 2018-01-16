@@ -2,7 +2,7 @@
 Make two folders: #RLV/Core and #RLV/Outfits. Now you can drag any outfits from the viewers' 'My Outfits' to #RLV/Outfits and keep what you always want to wear in #RLV/Core (such as your skin and shape).
 
 # Commands
-&lt;prefix&gt; outfits (Shows outfits)
+&lt;prefix&gt; outfits (Shows outfits) 
 &lt;prefix&gt; wear MyOutfit (Wear the outfit called MyOutfit)
 
 # Differences with VD OpenCollar
