@@ -1,6 +1,10 @@
 # Setup
 Make two folders: #RLV/Core and #RLV/Outfits. Now you can drag any outfits from the viewers' 'My Outfits' to #RLV/Outfits and keep what you always want to wear in #RLV/Core (such as your skin and shape).
 
+# Commands
+&lt;prefix&gt; outfits (Shows outfits)
+&lt;prefix&gt; wear MyOutfit (Wear the outfit called MyOutfit)
+
 # Differences with VD OpenCollar
 ## RLVa is not needed
 There are two RLV implementations: RLV and RLVa. In OsCollar, Outfits work with any RLV and RLVa viewer. In the SL OpenCollar, Outfits only work with RLVa because RLV implements hidden folders different. We don't use hidden folders for outfits.
