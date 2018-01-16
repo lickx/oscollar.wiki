@@ -5,6 +5,9 @@ Make two folders: #RLV/Core and #RLV/Outfits. Now you can drag any outfits from 
 &lt;prefix&gt; outfits (Shows outfits)  
 &lt;prefix&gt; wear MyOutfit (Wear the outfit called MyOutfit)
 
+# Stripping
+The simple and most used way is just making a new outfit, call it 'Nude' or 'Bare' and put your nude essentials in such as a bare mesh body or mesh feet, without clothing. Advanced users can use SmartStrip (read on).
+
 # Differences with VD OpenCollar
 ## RLVa is not needed
 There are two RLV implementations: RLV and RLVa. In OsCollar, Outfits work with any RLV and RLVa viewer. In the SL OpenCollar, Outfits only work with RLVa because RLV implements hidden folders different. We don't use hidden folders for outfits.
