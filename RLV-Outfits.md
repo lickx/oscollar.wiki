@@ -10,10 +10,13 @@ For this to work, just populate an outfit with subfolders like this:
 * avatar (any other stuff that doesn't need to come off, like a different hair per outfit)
 * upper (containing a dummy shirt + a mesh top)
 * lower (containing a dummy pants + a mesh skirt and panties)
-* heels (containing a shoebase + mesh shoes)
+* heels (containing a shoebase + mesh shoes) 
+
 Whenever a system layer is now being stripped (like with the legacy UnDress app), any other objects and layers within the same folder are also stripped. That's basically the idea of SmartStrip.
 
 ## Mesh bodies and SmartStrip
-The idea is to always use the same mesh body in your core folder, and have any wearable mesh clothes in Outfits have a SmartAlpha script in it that alpha's out parts on wearing (and unalpha on unwearing).
-For applier clothes something called an RLV applier is needed, which is just the same as a regular applier (say Sapphira, or Omega) but auto detaches after automatically applying when worn.
+The idea is to always use the same mesh body in your core folder, and have any wearable mesh clothes in Outfits have a SmartAlpha script in it that alpha's out parts on wearing (and unalpha on unwearing). 
+
+For applier clothes something called an RLV applier is needed, which is just the same as a regular applier (say Sapphira, or Omega) but auto detaches after automatically applying when worn. 
+
 Note that this is advanced stuff and can be quite a headache to set up. We can't give support on this.
