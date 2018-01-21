@@ -18,3 +18,4 @@ Description field: LEDNAME\~notexture\~nocolor\~nohide\~noshiny\~noglow
 ## FloatText  
 ## leashpoint  
 ## OpenLock and ClosedLock  
+Whichever lock is inactive gets alpha'd out
