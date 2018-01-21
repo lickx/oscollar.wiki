@@ -2,7 +2,7 @@
 ## Set a device name other than 'OsCollar'
 &lt;prefix&gt; device name Cyber Ring  
 In the .settings notecard:  
-GLOBAL=DeviceName\&Cyber Ring  
+GLOBAL=DeviceName\~Cyber Ring  
 
 ## Custom particle texture for the leash
 In the .settings notecard:  
