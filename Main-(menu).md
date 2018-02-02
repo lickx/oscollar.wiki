@@ -5,6 +5,8 @@ The private channel can be changed by <prefix> channel 2 (in this case to channe
 
 The safeword can be changed by <prefix> safeword NEWSAFEWORD
 
+A funny or insightful quote can be displayed on the menu by <prefix> quote This is a quote. To remove, use <prefix> rm quote
+
 # Buttons
 ## LOCK / UNLOCK
 Prevents or allows the wearer from detaching the collar
