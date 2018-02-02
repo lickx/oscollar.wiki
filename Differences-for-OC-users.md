@@ -28,3 +28,8 @@ These are the improvements and differences with OpenCollar you will notice as a 
 
 # Legacy apps
 * The camera app only works in OpenSim 0.9 because OpenSim 0.8 has an incomplete JSON implementation
+
+# RLV issues in OpenSim (not OsCollar bugs)
+* Access to the shared #RLV folder is not possible on a foreign grid if your homegrid has 'My Suitcase' enabled.
+* Giving a folder scriptwise to the target avi's #RLV folder is not possible if the target avi uses RLVa (Firestorm, Singularity and others). With Marine's RLV implementation it does work correctly (Cool VL Viewer, Kokua).
+* llMoveToTarget() (used by the leash) makes the target avi jump/fly. This behaviour can only be corrected by patching OpenSim (see opensim-patches folder).
