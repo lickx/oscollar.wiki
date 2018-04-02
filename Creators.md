@@ -13,6 +13,10 @@ Be sure to include the 'GoldChain' texture in the collar
 Set texture to 'Default Transparent Texture'  
 Description field: LEDNAME\~notexture\~nocolor\~nohide\~noshiny\~noglow  
 
+## Use the classical 'Looks' menu instead of 'Themes' for recoloring etc:
+In the .settings notecard:  
+INTERN=looks~1
+
 # Optional feature prims are to be named in their object descriptions:
 ## Bell  
 ## FloatText  
