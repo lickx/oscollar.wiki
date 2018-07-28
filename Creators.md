@@ -23,3 +23,6 @@ INTERN=looks~1
 ## leashpoint  
 ## OpenLock and ClosedLock  
 Whichever lock is inactive gets alpha'd out
+
+## Adding custom bell sounds
+Drop in sounds prefixed with bell_ in the rootprim inventory
