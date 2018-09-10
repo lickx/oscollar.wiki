@@ -6,7 +6,9 @@ Variables are prefixed with their type:
 * rotation rMyRot
 * list lMyList
 * float fMyFloat  
-Booleans are written as iMyBoolean  
+
+Booleans are written as iMyBoolean
+
 Global variables get an additional prefix: g_
 * integer g_iMyInt
 * string g_sMyString
