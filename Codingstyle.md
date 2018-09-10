@@ -5,8 +5,8 @@ Variables are prefixed with their type:
 * vector vMyVector
 * rotation rMyRot
 * list lMyList
-* float fMyFloat
-Booleans are written as iMyBoolean
+* float fMyFloat  
+Booleans are written as iMyBoolean  
 Global variables get an additional prefix: g_
 * integer g_iMyInt
 * string g_sMyString
