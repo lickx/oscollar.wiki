@@ -6,7 +6,7 @@ Variables are prefixed with their type:
 * rotation rMyRot
 * list lMyList
 * float fMyFloat
-Booleans are written as iMyBoolean  
+Booleans are written as iMyBoolean
 Global variables get an additional prefix: g_
 * integer g_iMyInt
 * string g_sMyString
@@ -16,7 +16,7 @@ Constants don't have a prefix and are written in ALL_CAPS:
 integer LOCATION_FLAGS = 31;
 
 # Functions
-Function names are camelcase without prefix for the return value:
+Function names are camelcase without prefix for the return value:  
 integer MyFunction(string sMyParam)
 
 # Identation
