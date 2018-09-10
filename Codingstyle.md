@@ -27,7 +27,8 @@ Here the project is less consistent
 Try to avoid inline brackets:  
 if (x) { DoSomething(); DoSomethingElse(); }  
 OpenSim might choke on nested conditional statements if no brackets are used on the outer condition:
-```if (x)
+```
+if (x)
     if (z)
         DoSomething();
     else
@@ -36,7 +37,8 @@ else
     AnotherThing();
 ```
 This should have been written as:
-```if (x) {
+```
+if (x) {
     if (z)
         DoSomething();
     else
