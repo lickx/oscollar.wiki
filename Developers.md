@@ -9,3 +9,6 @@
 
 # LSL syntax
 There are differences between the Second Life and OpenSim LSL languages. See [[LSL compatibility|LSLCompatibility]]
+
+# Bugs in OpenSim
+[[OpenSim Bugs|These are bugs]] out of our control that affect OsCollar
