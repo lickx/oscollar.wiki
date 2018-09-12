@@ -1,0 +1,5 @@
+OpenSim bugs that affect us
+
+* [0008356: llMoveToTarget throws exception when avi is seated](http://opensimulator.org/mantis/view.php?id=8356)
+* [0008250: llMoveToTarget() in attachment plays 'landing' anim when on a prim floor](http://opensimulator.org/mantis/view.php?id=8250)
+* [0007391: Messages sent with llRegionSayTo are only received by one listening script per prim (object?)](http://opensimulator.org/mantis/view.php?id=7391)
