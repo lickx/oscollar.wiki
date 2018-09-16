@@ -12,6 +12,9 @@
 # Differences for OpenCollar users
 See [[Differences for OC users]]
 
+# The OsCollar AO
+See [[OsCollar AO]]
+
 # Releases
 - [[OsCollar 6.9.0 (draft)|OsCollar 6.9.0 Release Notes]]
 - [[OsCollar 6.8.5|OsCollar 6.8.5 Release Notes]]
