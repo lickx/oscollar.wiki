@@ -4,14 +4,11 @@ OpenSim: if (vMyVector != ZERO_VECTOR)
 
 ### Is a key:
 SecondLife: if ((key)sMyString)  
-OpenSim: if (osIsKey(sMyString)) or if (osIsUUID(sMyString))
+OpenSim: if (osIsUUID(sMyString))
 
 ### Key not 00000000-0000-0000-0000-000000000000:
 SecondLife: if (kMyKey)  
 OpenSim: if (kMyKey != NULL_KEY)
-
-### Besides a valid UUID, it's possible for a key to be ""
-This has to do with the fact that keys are handled like strings internally in OpenSim.
 
 ### More than one negate expression:
 SecondLife: if (~Expr1 && ~Expr2)  
