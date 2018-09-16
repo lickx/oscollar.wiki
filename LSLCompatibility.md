@@ -46,6 +46,12 @@ When llMoveToTarget() used in more than one script in the same object, triggers 
 There are some interesting ossl functions but most can't be used on an unmodified opensim (apart from region owners/managers) and because we strive for maximum compatibility we keep usage of them limited. Not being able to use these functions in common scenarios begs the question why these ossl functions where invented for OpenSim at all.
 
 ### llMinEventDelay(float delay)
-Using this causes hard to find bugs. Either works somewhat at times > 0.5 or doesn't work reliably at all. Best to comment out this function.
+Either works somewhat at times > 0.5 or doesn't work reliably at all. Best to comment out this function.
+
+### llSleep(float delay)
+On XEngine will cause threads to lock on the simulator causing lag. Avoid this as much as possible by using the timer instead. The forthcoming YEngine script engine replacement for XEngine will solve this.
+
+### Delays
+Generally delays < 0.5 such as used by llSetTimerEvent() are not reliable. Will be improved once YEngine replaces XEngine in OpenSim.
 
 More to be added..
