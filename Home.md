@@ -7,5 +7,5 @@ OsCollar is a fully open-sourced submission collar for use in the OpenSim virtua
 * [[Developers]]
 * [[Sim owners]]
 
-A reference collar can be acquired at [['Kinky Hub'|http://opensimworld.com/hop/79958-Kinky-Hub]] in [[OsGrid|https://www.osgrid.org]].
+All of OsCollar is available at the sim 'Kinky Hub' in [[OsGrid|https://www.osgrid.org]]. The hypergrid adress is hg.osgrid.org:80:Kinky Hub
 
