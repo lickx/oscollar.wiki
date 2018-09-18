@@ -16,3 +16,5 @@ Remote
 
 AO / ZHao
 * The Zhao AO is obsolete now, please switch to using the much more optimized AO
+* Make AO buttons much more responsive
+* Check if worn before requesting anim perms (and RLV lock)
