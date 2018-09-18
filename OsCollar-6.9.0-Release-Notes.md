@@ -8,6 +8,7 @@ Device/Collar
 * RLV outfits now work the same as Peanut with a slight difference (to allow 'plain' RLV viewers); You will have to move #RLV/Core to #RLV/Outfits/basics and we don't use a dot prefix (which are hidden folders in RLVa)
 * Builders can now choose oc_looks over oc_themes for different ways of customization
 * Builders can choose to not allow updating their creations scriptset
+* You can now park your partner leashed to a balloon using &lt;park&gt;park (thank you Aaack!)
 * Tons of other small fixes and improvements
 
 Remote
