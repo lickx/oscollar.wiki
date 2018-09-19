@@ -1,3 +1,5 @@
+**NOT RELEASED YET**
+
 General
 * This brings OsCollar up to date with Peanut. Only OpenSim 0.9 and higher will be supported from now on
 
@@ -19,3 +21,4 @@ AO / ZHao
 * The Zhao AO is obsolete now, please switch to using the much more optimized AO
 * Make AO buttons much more responsive
 * Check if worn before requesting anim perms (and RLV lock)
+* Comes with an updater now to update your existing Oscollar AO 6.x or higher
