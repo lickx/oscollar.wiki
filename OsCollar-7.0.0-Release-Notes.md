@@ -22,3 +22,4 @@ AO / ZHao
 * Make AO buttons much more responsive
 * Check if worn before requesting anim perms (and RLV lock)
 * Comes with an updater now to update your existing Oscollar AO 6.x or higher
+* Worked around an OpenSim bug about sitting (on furniture, poseball etc) while wearing the AO. The bug is complicated and has to be Mantis'ed.
