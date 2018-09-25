@@ -7,6 +7,11 @@
 * Use the full perm reference stuff to test your changes inworld
 * Do a pull request for your branches' changes to be included
 
+# Branches
+* [[oscollar6|https://github.com/lickx/oscollar/tree/oscollar6]] - OpenSim 0.8
+* [[oscollar7|https://github.com/lickx/oscollar/tree/oscollar7]] - OpenSim 0.9+
+* [[inworldz|https://github.com/lickx/oscollar/tree/inworldz]] - Halcyon/Inworldz (inactive)
+
 # LSL syntax
 There are differences between the Second Life and OpenSim LSL languages. See [[LSL compatibility|LSLCompatibility]]
 
