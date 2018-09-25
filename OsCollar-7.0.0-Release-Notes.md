@@ -1,5 +1,3 @@
-**NOT RELEASED YET**
-
 General
 * This brings OsCollar up to date with Peanut. Only OpenSim 0.9 and higher will be supported from now on, while 6.x will keep receiving maintenance updates for users of obsolete OpenSim versions.
 
