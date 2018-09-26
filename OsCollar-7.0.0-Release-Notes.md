@@ -5,7 +5,7 @@ Device/Collar
 * Height scalar animations and notecard are obsolete now. They should not be included anymore in new devices
 * Petting has replaced the dated couples animations
 * Crawling has replaced the old antislide, making for more fun roleplay. This works in conjunction with the OsCollar AO
-* RLV outfits now work the same as Peanut with a slight difference (to allow 'plain' RLV viewers); You will have to move #RLV/Core to #RLV/Outfits/basics and we don't use a dot prefix (which are hidden folders in RLVa)
+* RLV outfits now work the same as Peanut; Marine's standard RLV is also supported (they will use #RLV/Outfits/basics instead of #RLV/Outfits/.basics)
 * Builders can now choose oc_looks over oc_themes for different ways of customization
 * Builders can choose to not allow updating their creations scriptset by leaving out the oc_update script
 * You can now park your partner leashed to a balloon using &lt;prefix&gt;park (thank you Aaack!)
