@@ -10,6 +10,7 @@ Device/Collar
 * Builders can choose to not allow updating their creations scriptset by leaving out the oc_update script
 * You can now park your partner leashed to a balloon using &lt;prefix&gt;park (thank you Aaack!)
 * Tons of other small fixes and improvements
+* Vanilla mode is enabled by default now; this makes the wearer always Owner until they assign another owner AND disable vanilla in the settings
 
 Remote
 * A seperate OsGrid version of the Remote will be included that can show the sub/pet profile picture directly without having to insert profile textures
