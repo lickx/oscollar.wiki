@@ -19,6 +19,16 @@ Set a funny or naughty quote to appear in the device's menu
 # Differences for OpenCollar users
 See [[Differences for OC users]]
 
+# Questions and answers
+**Q: Why doesn't the leash show?**  
+A: You have set your viewer to not show attached particles. In Firestorm, see menu Developer-&gt;Rendering-&gt;Render Attached Particles. Also make sure the amount of particles in the Graphics preferences is reasonable.
+
+**Q: Some menu buttons disappeared?**  
+A: Click Settings-&gt;Fix Menus
+
+**Q: RLV does not seem to work?**  
+A: This happens rarily on first use; Just re-attach the device. Also make sure that you have RLV enabled in your viewer AND RLV is actually enabled on the device (by default it is).
+
 # The OsCollar AO
 See [[OsCollar AO]]
 
