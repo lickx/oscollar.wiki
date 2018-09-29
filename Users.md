@@ -9,6 +9,13 @@
 * [[Settings|Settings (menu)]]
 * [[About|About (menu)]]
 
+# More features
+**&lt;prefix&gt; park**  
+Parks your sub leashed to a balloon  
+
+**&lt;prefix&gt; quote**  
+Set a funny or naughty quote to appear in the device's menu
+
 # Differences for OpenCollar users
 See [[Differences for OC users]]
 
