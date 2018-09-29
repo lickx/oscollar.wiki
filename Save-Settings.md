@@ -14,13 +14,12 @@ To make recovering from script state loss easier, we made it so settings can not
 
 On a default OpenSim configuration, saving will only work if you are the region owner or a region manager. To enable this functionality for any user visiting the region, look into "config-include/osslEnable.ini" for:
 
-  Allow_osMakeNotecard =            ${OSSL|osslParcelO}ESTATE_MANAGER,ESTATE_OWNER  
+> Allow_osMakeNotecard =            ${OSSL|osslParcelO}ESTATE_MANAGER,ESTATE_OWNER  
 or  
-  Allow_osMakeNotecard =            ${XEngine|osslParcelO}ESTATE_MANAGER,ESTATE_OWNER
+>   Allow_osMakeNotecard =            ${XEngine|osslParcelO}ESTATE_MANAGER,ESTATE_OWNER
 
 Change this line to read:
-
-  Allow_osMakeNotecard =            true
+>   Allow_osMakeNotecard =            true
 
 Should this not be possible (ie. grid policy), then your only recourse is the old method:
 
