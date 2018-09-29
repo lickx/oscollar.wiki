@@ -4,6 +4,7 @@ OpenSim is plagued by loss of script state. This can happen in various situation
 * Local teleport
 * Hypergrid teleport at the 2nd jump
 * Relogging into a different sim
+* Moving into a sim that runs a different script engine (like XEngine vs. YEngine0
 
 What is script state? It means amongst other things the contents of any variables, and the state the state-machine is in.
 
