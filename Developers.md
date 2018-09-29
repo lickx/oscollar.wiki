@@ -18,3 +18,6 @@ There are differences between the Second Life and OpenSim LSL languages. See [[L
 
 # Bugs in OpenSim
 [[These are bugs|OpenSim bugs]] out of our control that affect OsCollar
+
+# Housestyle
+We use the [Liberation Sans Bold](https://en.wikipedia.org/wiki/Liberation_fonts) font for any artwork such as box art
