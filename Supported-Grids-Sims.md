@@ -22,7 +22,7 @@ Arcadia @ OsGrid | 0.9 | yes | yes
 # Simulator software
 Note: Settings saving you can enable yourself by editing osslEnable.ini
 
-Simulator software | (Derived-) Version | Leash patch | Settings saving
+Simulator software | (Derived-) Version | Leash patch | Settings saving default
 --- | --- | --- | ---
 [ArribaSim](https://github.com/ft-/arribasim-dev) | 0.8 | no | no
 [Halcyon](https://github.com/IslandzVW/halcyon) | 0.6 | no | yes
