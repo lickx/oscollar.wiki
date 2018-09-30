@@ -5,13 +5,13 @@ Settings saving: osMakeNotecard set to 'true' in osslEnable.ini
 # Grids where you rent a sim
 Grid | (Derived-) Version | Leash patch | Settings saving
 --- | --- | --- | ---
-DigiWorldz | 0.8 | no | no
-GCG | 0.8 | no | no
+[DigiWorldz](http://digiworldz.com/) | 0.8 | no | no
+[GCG](https://www.greatcanadiangrid.ca/) | 0.8 | no | no
 [HGLuv](https://hgluv.com/) | 0.9 | yes | yes
 [Infiniti](https://infinitigrid.com/) | 0.9 | ? | ?
 [KinkyGrid](https://kinkygrid.com/site/) | 0.9 | yes | yes
-Kitely | 0.8 | no | no
-Littlefield | 0.8 | ? | ?
+[Kitely](https://www.kitely.com/) | 0.8 | no | no
+[Littlefield](http://www.littlefieldgrid.com/) | 0.8 | yes | yes
 
 # Self hosted regions on open-to-connect grids
 Region @ Grid | (Derived-) Version | Leash patch | Settings saving
