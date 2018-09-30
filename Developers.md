@@ -1,9 +1,9 @@
 # Quick start
-* Get full perm stuff at 'Kinky Hub' in OsGrid
-* Install GitHub Desktop
+* Get full perm reference stuff at 'Kinky Hub' in OsGrid
+* Install GitHub Desktop or plain git
 * Fork the repository on the GitHub website
-* Download your fork
-* Start a new branch for your change(s)
+* Clone your fork
+* Start a new branch on your fork for your change(s)
 * Use the full perm reference stuff to test your changes inworld
 * Do a pull request for your branches' changes to be included
 
