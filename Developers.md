@@ -11,7 +11,7 @@
 * [[master|https://github.com/lickx/oscollar/tree/master]] - inactive, dev for future 7.x will take place here
 * [[oscollar6|https://github.com/lickx/oscollar/tree/oscollar6]] - OpenSim 0.8
 * [[oscollar7|https://github.com/lickx/oscollar/tree/oscollar7]] - OpenSim 0.9+
-* [[inworldz|https://github.com/lickx/oscollar/tree/inworldz]] - Halcyon/Inworldz (inactive)
+* [[inworldz|https://github.com/lickx/oscollar/tree/inworldz]] - Halcyon used by Inworldz/Islandz (inactive)
 
 # LSL syntax
 There are differences between the Second Life and OpenSim LSL languages. See [[LSL compatibility|LSLCompatibility]]
