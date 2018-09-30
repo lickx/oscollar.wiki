@@ -20,6 +20,7 @@ Kinky Hub @ OsGrid | 0.9 | yes | yes
 Arcadia @ OsGrid | 0.9 | yes | yes
 
 # Simulator software
+Note: Settings saving you can enable yourself by editing osslEnable.ini
 Simulator software | (Derived-) Version | Leash patch | Settings saving
 --- | --- | --- | ---
 [ArribaSim](https://github.com/ft-/arribasim-dev) | 0.8 | no | no
