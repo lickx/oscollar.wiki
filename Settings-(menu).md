@@ -1,10 +1,11 @@
 # Menu
 
-Print | Load | Save
---- | --- | ---
-Fix | Position | Rotation
-Size | Stealth | Themes
---- | --- | BACK
+```
+Print      Load      Save
+Fix      Position  Rotation
+Size     Stealth    Themes
+                     BACK
+```
 
 ## Print
 Print the settings to local. These can then be copy/pasted to replace the contents of the settings notecard.
