@@ -1,10 +1,10 @@
 # Menu
 
 ```
-Print      Load      Save
-Fix      Position  Rotation
-Size     Stealth    Themes
-                     BACK
+ Print     Load       Save
+  Fix    Position   Rotation
+ Size    Stealth     Themes
+                      BACK
 ```
 
 ## Print
@@ -13,29 +13,29 @@ Print the settings to local. These can then be copy/pasted to replace the conten
 ## Load
 Load the settings from the settings notecard. Handy for transferring all settings to a new collar.
 
-# Save
+## Save
 Save settings to the settings notecard. Preferred over Print, but not available in all grids/sims.
 
-# Fix
+## Fix
 If certain menu buttons don't show, fix them with this button.
 
-# Position
+## Position
 Position the device on your avatar (can be done with the build floater too)
 
-# Rotate
+## Rotate
 Rotate the device on your avatar (can be done with the build floater too)
 
-# Size
+## Size
 If the resizer extension is installed (oc_resizer), allows for scaling the size of the device up or down. This extension can be removed with &lt;prefix>&gt;rm resizer
 
-# Stealth
+## Stealth
 Hide or unhide the device
 
-# Themes
+## Themes
 If the themes extension is installed (oc_themes), choose between a visual theme for your device
 
-# Looks
+## Looks
 If the looks extension is installed (oc_looks), change visual elements of your device
 
-# BACK
+## BACK
 Return to the Main menu
