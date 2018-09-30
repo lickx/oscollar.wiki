@@ -1,13 +1,5 @@
-# The menu
-* [[Main|Main (menu)]]
-* [[Apps|Apps (menu)]]
-* [[Animations|Animations (menu)]]
-* [[Capture|Capture (menu)]]
-* [[Leash|Leash (menu)]]
-* [[RLV|RLV (menu)]]
-* [[Access|Access (menu)]]
-* [[Settings|Settings (menu)]]
-* [[About|About (menu)]]
+# The menu interface
+Besides commands in local or a private channel, the most easy way to use the device (for beginners) is through the menus. Click [[here for the Main menu|Main (menu)]].
 
 # More features
 **&lt;prefix&gt; park**  
