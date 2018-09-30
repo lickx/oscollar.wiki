@@ -3,7 +3,6 @@
 Print | Load | Save
 --- | --- | ---
 Fix | Position | Rotation
---- | --- | ---
 Size | Stealth | Themes
 - | - | BACK
 
