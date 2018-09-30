@@ -38,4 +38,4 @@ If the themes extension is installed (oc_themes), choose between a visual theme 
 If the looks extension is installed (oc_looks), change visual elements of your device
 
 ## BACK
-Return to the Main menu
+Return to the [[Main menu|https://github.com/lickx/oscollar/wiki/Users]]
