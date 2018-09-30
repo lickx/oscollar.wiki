@@ -16,6 +16,9 @@
 # LSL syntax
 There are differences between the Second Life and OpenSim LSL languages. See [[LSL compatibility|LSLCompatibility]]
 
+# Suggested jobs
+* The new features and bugfixes from the oscollar7 branch need to be backported to the oscollar6 branch, which is the branch that remains compatible with legacy OpenSim 0.8 versions. Many OpenSim 0.8 grids and their users would be happy.
+
 # Bugs in OpenSim
 [[These are bugs|OpenSim bugs]] out of our control that affect OsCollar
 
