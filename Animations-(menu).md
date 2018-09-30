@@ -4,11 +4,11 @@
    AO Menu       AO ON      AO OFF
     Pose        Pet Me!     BACK
 ```
-## [] AnimLock
+## ☐ AnimLock
 
-## [] Posture
+## ☐ Posture
 
-## [] Crawl
+## ☐ Crawl
 If enabled, crawl when moving while posed
 
 ## AO Menu
@@ -25,6 +25,6 @@ If enabled, crawl when moving while posed
 Return to [[Main Menu|Main (menu)]]
 
 # Legacy buttons
-## [] AntiSlide
+## ☐ AntiSlide
 ## Couples
 Couple animations
