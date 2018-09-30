@@ -7,9 +7,9 @@ Grid | (Derived-) Version | Leash patch | Settings saving
 --- | --- | --- | ---
 DigiWorldz | 0.8 | no | no
 GCG | 0.8 | no | no
-[[HGLuv|https://hgluv.com/]] | 0.9 | yes | yes
-[[Infiniti|https://infinitigrid.com/]] | 0.9 | ? | ?
-[[KinkyGrid|https://kinkygrid.com/site/]] | 0.9 | yes | yes
+[HGLuv](https://hgluv.com/) | 0.9 | yes | yes
+[Infiniti](https://infinitigrid.com/) | 0.9 | ? | ?
+[KinkyGrid](https://kinkygrid.com/site/) | 0.9 | yes | yes
 Kitely | 0.8 | no | no
 Littlefield | 0.8 | ? | ?
 
