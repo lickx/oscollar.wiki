@@ -20,6 +20,9 @@ Set a funny or naughty quote to appear in the device's menu
 See [[Differences for OC users]]
 
 # Questions and answers
+**Q: Is my grid or sim provider supported?**  
+A: See [[supported grids/sims|Supported Grids/Sims]]
+
 **Q: Why doesn't the leash show?**  
 A: You have set your viewer to not show attached particles. In Firestorm, see menu Developer-&gt;Rendering-&gt;Render Attached Particles. Also make sure the amount of particles in the Graphics preferences is reasonable.
 
