@@ -8,7 +8,7 @@ Parks your sub leashed to a balloon
 **&lt;prefix&gt; quote**  
 Set a funny or naughty quote to appear in the device's menu
 
-**&lt;prefix&gt; device name _New device name_**
+**&lt;prefix&gt; device name _New device name_**  
 Change device/collar name
 
 # Differences for OpenCollar users
