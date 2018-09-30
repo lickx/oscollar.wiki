@@ -22,6 +22,7 @@ Arcadia @ OsGrid | 0.9 | yes | yes
 # Simulator software
 Simulator software | (Derived-) Version | Leash patch | Settings saving
 --- | --- | --- | ---
+[ArribaSim](https://github.com/ft-/arribasim-dev) | 0.8 | no | no
 [Halcyon](https://github.com/IslandzVW/halcyon) | 0.6 | no | yes
 HGLuv simulator | 0.9 | yes | yes
 [lickx-mono5](https://github.com/lickx/opensim) | 0.9 | yes | yes
