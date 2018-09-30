@@ -1,6 +1,6 @@
 # Explanation
-Leash patch: llMoveToTarget bugs fixed (see [[patches|https://github.com/lickx/oscollar/tree/master/opensim-patches]])
-Settings saving: osMakeNotecard set to 'true' in osslEnable.ini
+Leash patch: llMoveToTarget bugs fixed (see [[patches|https://github.com/lickx/oscollar/tree/master/opensim-patches]])  
+Settings saving: osMakeNotecard set to 'true' in osslEnable.ini ([[Read here why this is important|https://github.com/lickx/oscollar/wiki/Save-Settings]])
 
 # Grids where you rent a sim
 Grid | (Derived-) Version | Leash patch | Settings saving
