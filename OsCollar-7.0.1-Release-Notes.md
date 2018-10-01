@@ -1,7 +1,7 @@
 This 7.0.1 point release adds back OpenSim 0.8 support. We have not forgotten you!
 
 # Device / Collar
-* Settings have become more robust; it will help in resolving issue #76. More work possible needed. Please add your findings to the issue report if you have that bug occur!
+* Settings have become more robust; it will help in resolving [issue #76](https://github.com/lickx/oscollar/issues/76). More work possible needed. Please add your findings to the [issue report](https://github.com/lickx/oscollar/issues/76) if you have that bug occur!
 * Whenever the user teleports or crosses a region, any child prims are informed in the linkset. This is the proper way to do it according to the LSL specifications and guaranteed to work
 * Properly stop timers according to LSL specifications by using 0.0 instead of 0 (float numbers can cause funny effects)
 * Resizer made compatible with OpenSim 0.8. Also allows scaling further down than llScaleByFactor which uses Linden limits for prim sizes and only works in OpenSim 0.9
