@@ -1,13 +1,11 @@
-# Info
-The prefix is displayed, which is by default the first two letters of your first name. To change it, type &lt;prefix&gt; prefix xy (to change it to xy).
-
-The private channel can be changed by &lt;prefix&gt; channel 2 (in this case to channel 2)
-
-The safeword can be changed by &lt;prefix&gt; safeword NEWSAFEWORD
-
-A funny or insightful quote can be displayed on the menu by &lt;prefix&gt; quote This is a quote. To remove, use &lt;prefix&gt; rm quote
-
 # Menu
+The prefix is displayed, which is by default the first two letters of your first name. To change it, type **&lt;prefix&gt; prefix xy** (to change it to xy).
+
+The private channel can be changed by typing **&lt;prefix&gt; channel 2** (in this case to channel 2)
+
+The safeword can be changed by typing **&lt;prefix&gt; safeword NEWSAFEWORD**
+
+A funny or insightful quote can be displayed on the menu by typing **&lt;prefix&gt; quote This is a quote**. To remove, use **&lt;prefix&gt; rm quote**
 ```
    LOCK     Apps    Animations
  Capture    Leash      RLV
