@@ -1,3 +1,5 @@
+**Not yet released. Soon!**
+
 This 7.0.1 point release adds back OpenSim 0.8 support. We have not forgotten you!
 
 # Device / Collar
