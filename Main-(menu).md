@@ -20,7 +20,7 @@ Prevents or allows the wearer from detaching the collar
 Opens the menu for installed apps
 
 ## Animations
-Opens the animation menu
+Opens the [[animation menu|Animations (menu)]]
 
 ## Capture
 Opens the menu for short-term capture roleplay
