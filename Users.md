@@ -31,6 +31,7 @@ A: This happens rarily on first use; Just re-attach the device. Also make sure t
 See [[OsCollar AO]]
 
 # Releases
+- [[OsCollar 7.0.1 (Draft)|OsCollar 7.0.1 Release Notes]]
 - [[OsCollar 7.0.0|OsCollar 7.0.0 Release Notes]]
 - [[OsCollar 6.8.5|OsCollar 6.8.5 Release Notes]]
 - [[OsCollar 6.8.4|OsCollar 6.8.4 Release Notes]]
