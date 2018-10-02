@@ -1,10 +1,9 @@
 OpenSim is plagued by loss of script state. This can happen in various situations:
 
-* Local sim crossing
-* Local teleport
-* Hypergrid teleport at the 2nd jump
+* Sim crossing between 2 different script engines (like XEngine vs YEngine)
+* Sometimes with local crossings on the same script engine
+* Hypergrid teleport/crossing after the initial Hypergrid jump/teleport
 * Relogging into a different sim
-* Moving into a sim that runs a different script engine (like XEngine vs. YEngine0
 
 What is script state? It means amongst other things the contents of any variables, and the state the state-machine is in.
 
@@ -23,7 +22,7 @@ or
 Change this line to read:
 >   Allow_osMakeNotecard =            true
 
-Should this not be possible (ie. grid policy), then your only recourse is the old method:
+Should this not be possible (ie. grid policy), then your only recourse is the method they use in SL:
 
 * Press "Print" in the Settings dialog to get a printout of your settings in local chat
 * Type *\<prefix\>show storage* to make the storage prim appear
