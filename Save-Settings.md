@@ -1,9 +1,9 @@
 OpenSim is plagued by loss of script state. This can happen in various situations:
 
-* Sim crossing between 2 different script engines (like XEngine vs YEngine)
-* Sometimes with local crossings on the same script engine
-* Hypergrid teleport/crossing after the initial Hypergrid jump/teleport
-* Relogging into a different sim
+* Local grid sim crossing between 2 different script engines (like XEngine vs YEngine)
+* Local grid sim crossing on the same script engine (occasionaly.. hard to reproduce consistently)
+* Teleport or sim crossing on another grid after the initial hypergrid teleport to the 1st sim
+* Relogging into a different sim on the local grid
 
 What is script state? It means amongst other things the contents of any variables, and the state the state-machine is in.
 
@@ -11,7 +11,7 @@ One way to store data would be storing info in prim metadata; for example some s
 
 To make recovering from script state loss easier, we made it so settings can not only be printed, but also saved to the .settings card. Do note that by design, the .settings card was never intended for the purpose of storing all kinds of stuff but we have no other easy recourse.
 
-On a default OpenSim configuration, saving will only work if you are the region owner or a region manager. To enable this functionality for any user visiting the region, look into "config-include/osslEnable.ini" for:
+On a default OpenSim configuration, saving notecards will only work if you are the region owner or a region manager. To enable this functionality for any user visiting the region, look into "config-include/osslEnable.ini" for:
 
 > Allow_osMakeNotecard =            ${OSSL|osslParcelO}ESTATE_MANAGER,ESTATE_OWNER
 
