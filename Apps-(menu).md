@@ -1,12 +1,13 @@
 # Legacy Apps
-* [[Legacy Bell|Legacy Bell (app)]]
-* [[Legacy Titler|Legacy Titler (app)]]
-* [[Legacy Badwords|Legacy Badwords (app)]]
-* [[Legacy Bookmarks|Legacy Bookmarks (app)]]
-* [[Legacy Camera|Legacy Camera (app)]]
-* [[Legacy Timer|Legacy Timer (app)]]
-* [[Legacy Un/dress|Legacy Un/dress (app)]]
-* [[Legacy RLV Stuff|Legacy RLV Stuff (app)]]
+* [[Bell|Bell (app)]]
+* [[Titler|Titler (app)]]
+* [[Badwords|Badwords (app)]]
+* [[Bookmarks|Bookmarks (app)]]
+* [[Camera|Camera (app)]]
+* [[Timer|Timer (app)]]
+* [[Un/dress|Un/dress (app)]]
+* [[RLV Stuff|RLV Stuff (app)]]
+* [[Shocker|Shocker (app)]]
 
 # Third party Apps
 * [[OsCuffs|OsCuffs (app)]]
