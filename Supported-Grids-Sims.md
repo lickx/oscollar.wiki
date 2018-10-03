@@ -9,7 +9,7 @@ Grid | (Derived-) Version | Leash patch | Settings saving
 [DigiWorldz](http://digiworldz.com/) | 0.8 | no | no
 [GCG](https://www.greatcanadiangrid.ca/) | 0.8 | no | no
 [HGLuv](https://hgluv.com/) | 0.9 | yes | yes
-[Infiniti](https://infinitigrid.com/) | 0.9 | ? | ?
+[Infiniti](https://infinitigrid.com/) | 0.9 | yes | yes
 [KinkyGrid](https://kinkygrid.com/site/) | 0.9 | yes | yes
 [Kitely](https://www.kitely.com/) | 0.8 | no | no
 [Littlefield](http://www.littlefieldgrid.com/) | 0.8 | yes | yes
