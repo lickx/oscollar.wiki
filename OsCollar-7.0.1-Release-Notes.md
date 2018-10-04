@@ -1,5 +1,7 @@
 This 7.0.1 point release adds back OpenSim 0.8 support. We have not forgotten you!
 
+We also tested compiling on YEngine. This succeeded without errors, making OsCollar future proof.
+
 # Device / Collar
 * Settings have become more robust; it will help in resolving [issue #76](https://github.com/lickx/oscollar/issues/76). More work possible needed. Please add your findings to the [issue report](https://github.com/lickx/oscollar/issues/76) if you have that bug occur!
 * Whenever the user teleports or crosses a region, any child prims are informed in the linkset. This is the proper way to do it according to the LSL specifications and guaranteed to work
