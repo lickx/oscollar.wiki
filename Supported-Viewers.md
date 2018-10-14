@@ -2,4 +2,4 @@
 For all OsCollar stuff, any modern viewer with an up-to-date RLV or RLVa implementation will work. I test stuff on Firestorm (for RLVa) and Cool VL Viewer (for RLV).
 
 # RLV Traps
-Because of a bug in OpenSim concerning llGiveInventoryList and RLVa, any traps that expect to be able to give and then force-wear items from the shared #RLV folder will not work correctly in RLVa viewers such as Firestorm or Singularity. So for the most hardcore RLV users I can only advise 'standard' RLV viewers such as [http://sldev.free.fr/](Cool VL Viewer) or [https://sourceforge.net/projects/kokua.team-purple.p/files/Kokua-OS/](Kokua-OS).
+Because of a bug in OpenSim concerning llGiveInventoryList and RLVa, any traps that expect to be able to give and then force-wear items from the shared #RLV folder will not work correctly in RLVa viewers such as Firestorm or Singularity. So for the most hardcore RLV users I can only advise 'standard' RLV viewers such as [Cool VL Viewer](http://sldev.free.fr/) or [Kokua-OS](https://sourceforge.net/projects/kokua.team-purple.p/files/Kokua-OS/).
