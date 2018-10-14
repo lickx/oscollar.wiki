@@ -20,7 +20,4 @@ These are the improvements and differences with OpenCollar you will notice as a 
 * In addition to RLVa, also allow RLV viewers to use outfits. This is auto detected (RLV viewers will use #RLV/Outfits/basics, while RLVa viewers will use #RLV/Outfits/.basics)
 
 # All menus
-* Abandon clickable links (introduced in viewer 2 and 3) in the menus to reduce visual clutter since we have a lot of v1-like viewer users that don't support links (or only for the secondlife.com domain that the LL docs specifies)
-
-# Legacy apps
-* The camera app only works in OpenSim 0.9 because OpenSim 0.8 has an incomplete JSON implementation
+* Abandon clickable links (introduced in viewer 2 and 3) in the menus to reduce visual clutter since we have a lot of v1-like viewer users that don't support links (or only for the secondlife.com domain according to the official Linden specification)
