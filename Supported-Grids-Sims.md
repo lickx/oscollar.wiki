@@ -30,7 +30,8 @@ Simulator software | (Derived-) Version | Leash patch applied | Settings saving 
 HGLuv simulator | 0.9 | yes | yes
 [lickx-mono5](https://github.com/lickx/opensim) | 0.9 | yes | yes
 [Metropolis OpenSim](https://hypergrid.org/metropolis/wiki/en/index.php?title=SIM) | 0.8 | no | no
-[OpenSim 0.9.x](http://opensimulator.org/wiki/Download) | 0.9 | no | no
 [OpenSim 0.8.x](http://opensimulator.org/wiki/Download) | 0.8 | no | no
+[OpenSim 0.9.x](http://opensimulator.org/wiki/Download) | 0.9 | no | no
+[OpenSim master](http://opensimulator.org/wiki/Development) | 0.9 | yes | no
 [OsGrid OpenSim](https://www.osgrid.org/download.php) | 0.9 | no | no
 [ZetaSim](https://zetaworlds.com/host-your-own) | 0.9 | ? | no
