@@ -19,4 +19,4 @@ List of ossl functions used throughout the project:
 This is a problem within OpenSim core that can be fixed by applying the patch in [opensim-patches](https://github.com/lickx/opencollar-os/tree/master/opensim-patches/MoveToTarget).
 
 # OpenSim throws exceptions when leashed sub is seated
-A fix for OpenSim is in [opensim-patches](https://github.com/lickx/opencollar-os/tree/master/opensim-patches/MoveToTarget).
+A fix for OpenSim is in [opensim-patches](https://github.com/lickx/opencollar-os/tree/master/opensim-patches/MoveToTarget). This fix is now integrated in master (but not yet in a binary release)
