@@ -18,7 +18,7 @@ Grid | (Derived-) Version | Leash patch | Settings saving
 Region @ Grid | (Derived-) Version | Leash patch | Settings saving
 --- | --- | --- | ---
 Kinky Hub @ OsGrid | 0.9 | yes | yes
-Arcadia @ OsGrid | 0.9 | yes | yes
+ArcadiaShop @ OsGrid | 0.9 | yes | yes
 
 # Simulator software
 You need to patch the sourcecode if the leash patch is not applied. Settings saving can be enabled on any of these listed simulators by editing osslEnable.ini
